@@ -8,6 +8,7 @@ crust=$(realpath "${1:?clean Crust checkout}")
 oracle=$(realpath "${2:?clean Lean-Rattle checkout}")
 mkdir "${3:?new scratch directory}"
 out=$(realpath "$3")
+# Source revision is v2.9.0; the finance ELF and corpus are the v2.6 baseline.
 rb_rev=44fa2cc344d14f4ffebe997105db7319d7735b48
 crust_rev=23cb4c63e8771ab72f0831c5abf80c5bfe057e79
 oracle_rev=d9db05979dbe443e50ad96aaa45c0f5a1b36365a
