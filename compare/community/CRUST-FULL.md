@@ -35,3 +35,7 @@ The script archives the exact Rootbit 2.6 source, uses the same
 the corpus and ELF hashes before running either artifact. No Crust
 source or binary is redistributed. The output includes raw CSVs and a
 [receipt](crust_full_receipt.json) pinned to their hashes.
+
+## Independent review
+
+See the [independent review guide and optional upgrades](CRUST-INDEPENDENT-REVIEW.md).

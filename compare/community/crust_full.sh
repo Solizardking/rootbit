@@ -3,6 +3,7 @@
 set -euo pipefail
 export LC_ALL=C
 repo=$(git rev-parse --show-toplevel)
+invocation_dir=$(pwd -P)
 crust=$(realpath "${1:?clean Crust checkout}")
 oracle=$(realpath "${2:?clean Lean-Rattle checkout}")
 mkdir "${3:?new scratch directory}"
@@ -25,7 +26,12 @@ python3.12 compare/full.py "$oracle" > "$out/full.csv"
 python3.12 rootbit.py --compact-errors compare/full.root -o "$out/runs/rootbit/bin/rootbit/full.so"
 (cd "$crust" && python3.12 -m crustcli compile native/examples/finance_amm.crust --target sbpf-finance-full --out "$out/runs/crust/bin/rootbit/full.so")
 (cd "$out" && sha256sum -c "$repo/compare/community/crust_full_inputs.sha256")
-export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$out/target}"
+target_dir="${CARGO_TARGET_DIR:-$out/target}"
+case "$target_dir" in
+    /*) ;;
+    *) target_dir="$invocation_dir/$target_dir" ;;
+esac
+export CARGO_TARGET_DIR="$target_dir"
 rustc --version | grep -q "^rustc 1\.100\.1 "
 cargo build --offline --locked --release --manifest-path suite/harness/Cargo.toml --bin decisions
 for impl in rootbit crust; do
