@@ -1,0 +1,152 @@
+{
+  "schema": "rootbit/community-crust-full/v1",
+  "corpus_sha256": "a8094c01559cba3a874af381e96dede8871158ed378f55d6d5b22b8e9ef683f2",
+  "rootbit": {
+    "elf_bytes": 10304,
+    "elf_sha256": "08121fa41c9a10c1173df78f7a128a5d53a72bae770ce76ee037b1e5b218ae90",
+    "csv_sha256": "36d1af11996994fc21c08a22c69f3c6c343f22c533723e443c7716af50d929a4"
+  },
+  "crust": {
+    "elf_bytes": 10184,
+    "elf_sha256": "b7cb6b158144b1ee0d9aa1c3425e6343d69e56125fb53b55f61df22e529cd3d1",
+    "csv_sha256": "8425d0be034dba38d6cec61adbe7464a37af5d1b05acac76ac94ed16d37723f1"
+  },
+  "aggregate": {
+    "cases": 140000,
+    "rootbit_mean_cu": 232.7814,
+    "crust_mean_cu": 154.4002,
+    "crust_lower": 139999,
+    "ties": 0,
+    "rootbit_lower": 1,
+    "minimum_crust_lead_cu": -1
+  },
+  "operations": {
+    "1": {
+      "cases": 10000,
+      "rootbit_mean_cu": 65.7556,
+      "crust_mean_cu": 57.1325,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 7
+    },
+    "2": {
+      "cases": 10000,
+      "rootbit_mean_cu": 233.034,
+      "crust_mean_cu": 142.1753,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 4
+    },
+    "3": {
+      "cases": 10000,
+      "rootbit_mean_cu": 415.4004,
+      "crust_mean_cu": 218.6979,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 150
+    },
+    "4": {
+      "cases": 10000,
+      "rootbit_mean_cu": 417.861,
+      "crust_mean_cu": 214.4138,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 157
+    },
+    "5": {
+      "cases": 10000,
+      "rootbit_mean_cu": 471.7174,
+      "crust_mean_cu": 371.6263,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 53
+    },
+    "6": {
+      "cases": 10000,
+      "rootbit_mean_cu": 251.7465,
+      "crust_mean_cu": 205.8477,
+      "crust_lower": 9999,
+      "ties": 0,
+      "rootbit_lower": 1,
+      "minimum_crust_lead_cu": -1
+    },
+    "7": {
+      "cases": 10000,
+      "rootbit_mean_cu": 463.6415,
+      "crust_mean_cu": 396.9085,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 56
+    },
+    "8": {
+      "cases": 10000,
+      "rootbit_mean_cu": 467.4483,
+      "crust_mean_cu": 182.8878,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 47
+    },
+    "9": {
+      "cases": 10000,
+      "rootbit_mean_cu": 65.7999,
+      "crust_mean_cu": 52.4256,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 7
+    },
+    "10": {
+      "cases": 10000,
+      "rootbit_mean_cu": 51.0,
+      "crust_mean_cu": 50.0,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 1
+    },
+    "11": {
+      "cases": 10000,
+      "rootbit_mean_cu": 71.7388,
+      "crust_mean_cu": 60.6347,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 7
+    },
+    "12": {
+      "cases": 10000,
+      "rootbit_mean_cu": 93.4477,
+      "crust_mean_cu": 66.4525,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 22
+    },
+    "13": {
+      "cases": 10000,
+      "rootbit_mean_cu": 119.5,
+      "crust_mean_cu": 88.0,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 31
+    },
+    "14": {
+      "cases": 10000,
+      "rootbit_mean_cu": 70.8486,
+      "crust_mean_cu": 54.4004,
+      "crust_lower": 10000,
+      "ties": 0,
+      "rootbit_lower": 0,
+      "minimum_crust_lead_cu": 16
+    }
+  },
+  "scope": "official 2.6 accepted case corpus; same layout and unmodified Rootbit harness; no timing or proof"
+}
