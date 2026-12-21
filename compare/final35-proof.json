@@ -1,0 +1,297 @@
+{
+  "arithmetic": [
+    "product to rounding",
+    "ceiling to divide",
+    "strict low to divide",
+    "strict borrow to divide",
+    "strict rejects zero",
+    "division overflow partition",
+    "one-word fast path",
+    "normalized pair",
+    "shift 0",
+    "shift 1",
+    "shift 2",
+    "shift 3",
+    "shift 4",
+    "shift 5",
+    "shift 6",
+    "shift 7",
+    "shift 8",
+    "shift 9",
+    "shift 10",
+    "shift 11",
+    "shift 12",
+    "shift 13",
+    "shift 14",
+    "shift 15",
+    "shift 16",
+    "shift 17",
+    "shift 18",
+    "shift 19",
+    "shift 20",
+    "shift 21",
+    "shift 22",
+    "shift 23",
+    "shift 24",
+    "shift 25",
+    "shift 26",
+    "shift 27",
+    "shift 28",
+    "shift 29",
+    "shift 30",
+    "shift 31",
+    "small divisor digit",
+    "digit estimate",
+    "correct exact",
+    "correct carry",
+    "correct one",
+    "correct two",
+    "carry detection",
+    "corrected digit range",
+    "two-digit composition",
+    "unscale quotient",
+    "nested floor product returns in scale",
+    "power bit 0",
+    "power bit 1",
+    "power bit 2",
+    "power bit 3",
+    "power bit 4",
+    "power bit 5",
+    "power bit 6",
+    "power bit 7",
+    "power bit 8",
+    "power bit 9",
+    "power bit 10",
+    "power bit 11",
+    "power bit 12",
+    "power bit 13",
+    "power bit 14",
+    "power bit 15",
+    "power terminates"
+  ],
+  "arms": [
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 8,
+      "machine_paths": 11,
+      "operation": 1,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 1,
+      "machine_paths": 4,
+      "operation": 2,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 4,
+      "machine_paths": 51,
+      "operation": 3,
+      "output_groups": 4,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 4,
+      "machine_paths": 51,
+      "operation": 4,
+      "output_groups": 4,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 12,
+      "machine_paths": 84,
+      "operation": 5,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 1,
+      "machine_paths": 7,
+      "operation": 6,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 32,
+      "machine_paths": 213,
+      "operation": 7,
+      "output_groups": 15,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 160,
+      "machine_paths": 504,
+      "operation": 8,
+      "output_groups": 25,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 4,
+      "machine_paths": 16,
+      "operation": 9,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 1,
+      "machine_paths": 7,
+      "operation": 10,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 6,
+      "machine_paths": 11,
+      "operation": 11,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 28,
+      "machine_paths": 40,
+      "operation": 12,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 16,
+      "machine_paths": 16,
+      "operation": 13,
+      "status": "proved"
+    },
+    {
+      "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+      "ir_paths": 4,
+      "machine_paths": 9,
+      "operation": 14,
+      "status": "proved"
+    }
+  ],
+  "block_lemmas": [
+    "budget product",
+    "budget rounding",
+    "budget saturation",
+    "priority cost and page bounds",
+    "priority wrapping and cap"
+  ],
+  "claim_arithmetic": [
+    "split products",
+    "carry bounds",
+    "single rounding",
+    "quotient fits",
+    "normalization"
+  ],
+  "helpers": {
+    "edges": {
+      "cross products with carry": 2,
+      "division selection and short quotients": 4,
+      "high digit": 4,
+      "limb split": 1,
+      "low digit": 4,
+      "power domain": 4,
+      "power loop step": 9,
+      "power return": 1,
+      "quotient normalization": 2,
+      "rejection": 1,
+      "rounding and carry": 6,
+      "success": 1
+    },
+    "elf_sha256": "2cf5a1f90ed3d47d88693c83767af9ba07d040f472d33d422eb7f4830f532cdc",
+    "model": {
+      "obligations": [
+        "four partial products reconstruct the u128 product",
+        "32-bit partial products and carry fit u64",
+        "rounding bias fits the numerator",
+        "ceil bias is the least upper quotient",
+        "strict quotient is the greatest integer below the ratio",
+        "restoring division loop preserves quotient and remainder",
+        "long division appends one radix digit",
+        "single-word quotient overflow criterion",
+        "normalization sets the high bit without losing a digit",
+        "32 or 64 restoring iterations reach zero without wrapping",
+        "normalized digit estimate and product bounds",
+        "two digit corrections suffice",
+        "carry shortcut preserves the residual",
+        "fixed-point multiplication remains in scale",
+        "all u16 exponents terminate with the specified rounded product trace",
+        "rounding carry detected by low word comparison",
+        "strict subtraction borrows exactly one word",
+        "short quotient digit stays within one word",
+        "normalization preserves the Euclidean quotient",
+        "normalized numerator fits the register pair",
+        "first digit estimate cannot overrun the correction product",
+        "corrected digit fits its radix",
+        "fixed-point helper quotient fits one word"
+      ],
+      "scope": "Integer algorithm models. Excludes instruction encoding and application contracts.",
+      "solver": "4.13.4",
+      "status": "proved"
+    },
+    "scope": "Decoded register transitions and integer lemmas. Composition uses the documented cut-point invariants and the sBPF local-call ABI."
+  },
+  "output_checks": [
+    {
+      "candidate_paths": 8,
+      "operation": 1
+    },
+    {
+      "candidate_paths": 1,
+      "operation": 2
+    },
+    {
+      "candidate_paths": 4,
+      "operation": 3
+    },
+    {
+      "candidate_paths": 4,
+      "operation": 4
+    },
+    {
+      "candidate_paths": 5,
+      "operation": 5
+    },
+    {
+      "candidate_paths": 1,
+      "operation": 6
+    },
+    {
+      "candidate_paths": 24,
+      "operation": 7
+    },
+    {
+      "candidate_paths": 150,
+      "operation": 8
+    },
+    {
+      "candidate_paths": 7,
+      "operation": 9
+    },
+    {
+      "candidate_paths": 1,
+      "operation": 10
+    },
+    {
+      "candidate_paths": 6,
+      "operation": 11
+    },
+    {
+      "candidate_paths": 28,
+      "operation": 12
+    },
+    {
+      "candidate_paths": 8,
+      "operation": 13
+    },
+    {
+      "candidate_paths": 4,
+      "operation": 14
+    }
+  ],
+  "scope": "Single owned account ABI, listed selectors only, paired cut rules and local call semantics."
+}

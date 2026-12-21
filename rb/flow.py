@@ -13,6 +13,9 @@ def optimize(c):
     if getattr(c,"fused",False):
         from .compact import fuse_floor_pair
         fuse_floor_pair(c)
+    if getattr(c,"final_opt",False):
+        from .final35 import finish
+        finish(c)
 
 
 def sweep(c,n):

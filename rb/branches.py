@@ -300,6 +300,14 @@ def execute(code, memory, fields, targets=None, intervals=False, *, statuses=Fal
                 check(loc in fields or (d==10 and off in range(-4096,0,8) and writes[op]==8),'invalid store')
                 mem[loc]=regs[s] & ((1<<(8*writes[op]))-1)
                 continue
+            if op in (0x7a,0x72,0x6a,0x62):
+                # Immediate store: the sign-extended constant, truncated to the field.
+                size={0x7a:8,0x6a:2,0x62:4,0x72:1}[op]
+                if d==1:check(z.eq(z.simplify(regs[1]),pointer),'invalid output base')
+                loc=(d,off,size)
+                check(loc in fields or (d==10 and off in range(-4096,0,8) and size==8),'invalid store')
+                mem[loc]=word(imm) & ((1<<(8*size))-1)
+                continue
             if targets and d==1 and op==191:
                 check(z.eq(z.simplify(regs[s]),pointer),"invalid register restore")
                 regs[1]=regs[s]

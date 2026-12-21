@@ -45,6 +45,7 @@ def main():
     parser.add_argument("--precision",action="store_true",help="specialize exact wide arithmetic on bounded operands")
     parser.add_argument("--compact-wide",action="store_true",help="optimize wide divisions and register lifetimes")
     parser.add_argument("--range-opt",action="store_true",help="experimental spill promotion for fused builds")
+    parser.add_argument("--final-opt",action="store_true",help="experimental immediate stores and copy coalescing after range promotion")
     parser.add_argument("--fused",action="store_true",help="use quotient scaling and fused register allocation")
     parser.add_argument("--no-specialize",action="store_true",help="disable bounded ratio and dispatch specializations")
     parser.add_argument("--short-power",action=argparse.BooleanOptionalAction,default=None,help="exit scaled powers when the remaining factor rounds to zero")
@@ -96,6 +97,8 @@ def main():
             compiler.compact_errors=args.compact_errors
             if args.fast_returns is not None:compiler.fast_returns=args.fast_returns
             if args.no_specialize:compiler.specialize=False
+            args.range_opt |= args.final_opt
+            compiler.final_opt=args.final_opt
             compiler.range_opt=args.range_opt
             args.fused |= args.range_opt
             compiler.fused=args.fused
